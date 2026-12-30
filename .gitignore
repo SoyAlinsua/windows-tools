@@ -1,0 +1,4 @@
+# Logs created by the scripts when testing
+
+*.log
+ping_log.txt
