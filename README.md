@@ -8,9 +8,10 @@ Every script that deletes or changes something asks before it does, and the Powe
 
 ## Scripts
 
-| Script | What it does | Admin? |
-| --- | --- | --- |
-| [`dev/Clean-UnrealProject.ps1`](dev/Clean-UnrealProject.ps1) | Deletes the temporary folders of an Unreal Engine project (`Intermediate`, `DerivedDataCache`, optionally `Saved` and `Binaries`) to free space and fix broken builds | No |
+| Script                                                           | What it does                                                                                                                                                          | Admin? |
+| ---------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| [`dev/Clean-UnrealProject.ps1`](dev/Clean-UnrealProject.ps1)     | Deletes the temporary folders of an Unreal Engine project (`Intermediate`, `DerivedDataCache`, optionally `Saved` and `Binaries`) to free space and fix broken builds | No     |
+| [`maintenance/Backup-Folder.ps1`](maintenance/Backup-Folder.ps1) | Backs up a folder with robocopy: copies new and changed files, never deletes from the backup, and logs the results                                                    | No     |
 
 ## Requirements
 
